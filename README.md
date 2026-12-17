@@ -1,6 +1,10 @@
 # Everforest Alpine Snow
 
-A light companion to [Everforest Alpine](https://github.com/jopesh/omarchy-everforest-alpine-theme) for [Omarchy](https://omarchy.org/), inspired by [sainnhe’s Everforest](https://github.com/sainnhe/everforest). Black Spruce text sits on a warm Snowpack background, with Alpine Mint for focus and pale Drift for sidebars and Chromium.
+A lighter take on [sainnhe’s Everforest](https://github.com/sainnhe/everforest) for [Omarchy](https://omarchy.org/), with five animated winter wallpapers and a palette of snow, spruce and mint.
+
+[Explore the palette and download all five 5K wallpapers](https://everforest-alpine.pages.dev/snow/)
+
+Prefer a dark desktop? Try [Everforest Alpine](https://github.com/jopesh/omarchy-everforest-alpine-theme).
 
 ![Everforest Alpine Snow in Neovim, btop, the terminal and Files](preview.png)
 
@@ -10,11 +14,13 @@ A light companion to [Everforest Alpine](https://github.com/jopesh/omarchy-everf
 omarchy theme install https://github.com/jopesh/omarchy-everforest-alpine-snow-theme
 ```
 
-Snow installs alongside Everforest Alpine. Choose either theme from the Omarchy theme menu.
+You can install both variants and switch between them from the Omarchy theme menu.
 
 ## Wallpapers
 
-Each scene includes a 5120 × 2880 WebP still, a 4.5-second [intro](backgrounds/intros) and a 12-second [loop](backgrounds/loops). Both videos are silent 4K H.264 at 24 fps.
+Follow the tracks through the firs, across the snowy ridge and down to a warm light by the lake.
+
+Each scene includes a 5120 × 2880 WebP still, a 4.5-second [intro](backgrounds/intros) and a seamless 12-second [loop](backgrounds/loops). Both videos are silent 4K H.264 at 24 fps.
 
 ### Fresh Tracks
 
@@ -22,9 +28,9 @@ Each scene includes a 5120 × 2880 WebP still, a 4.5-second [intro](backgrounds/
 
 | Sunlit Ridge | White Silence |
 | --- | --- |
-| ![Sun over a windblown ridge](backgrounds/2-Sunlit-Ridge.webp) | ![Snow drifting across the slopes](backgrounds/3-White-Silence.webp) |
+| ![Sun over a windblown ridge](backgrounds/2-Sunlit-Ridge.webp) | ![A lone spruce in a snowy meadow](backgrounds/3-White-Silence.webp) |
 | **Frozen Prism** | **Winter Haven** |
-| ![Snowy peaks reflected in the lake](backgrounds/4-Frozen-Prism.webp) | ![Cedar A-frame beneath the ridge](backgrounds/5-Winter-Haven.webp) |
+| ![Snowy peaks reflected in the lake](backgrounds/4-Frozen-Prism.webp) | ![A cozy home beneath the snowy ridge](backgrounds/5-Winter-Haven.webp) |
 
 ## License
 
