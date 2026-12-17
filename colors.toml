@@ -2,7 +2,7 @@ mode = "light"
 
 # Alpine Mint
 accent = "#10715b"
-# Selection
+# Glacier Ice
 selection = "#d1f3e4"
 # Sagebrush
 muted = "#596f69"
@@ -11,18 +11,18 @@ muted = "#596f69"
 background = "#f6f5eb"
 # Drift
 dark_background = "#e8eee5"
-# Recessed surface
+# Frosted Sage
 darker_background = "#dae5db"
-# Raised surface
+# Fresh Powder
 lighter_background = "#f0f3eb"
 
 # Black Spruce
 foreground = "#202e32"
-# Secondary text
+# Winter Willow
 dark_foreground = "#485e58"
-# Supporting text
+# Fir Bough
 light_foreground = "#334946"
-# Emphasis
+# Polar Night
 bright_foreground = "#091c1f"
 
 # Rowan Berry
