@@ -1,0 +1,56 @@
+mode = "light"
+
+# Alpine Mint
+accent = "#10715b"
+# Selection
+selection = "#d1f3e4"
+# Sagebrush
+muted = "#596f69"
+
+# Snowpack
+background = "#f6f5eb"
+# Drift
+dark_background = "#e8eee5"
+# Drift
+darker_background = "#e8eee5"
+# Snowpack
+lighter_background = "#f6f5eb"
+
+# Black Spruce
+foreground = "#202e32"
+# Sagebrush
+dark_foreground = "#596f69"
+# Sagebrush
+light_foreground = "#596f69"
+# Black Spruce
+bright_foreground = "#202e32"
+
+# Rowan Berry
+red = "#a33f42"
+# Golden Larch
+yellow = "#91601b"
+# Amber Ridge
+orange = "#a4502f"
+# Meadow Moss
+green = "#416f51"
+# Glacier Lake
+cyan = "#237469"
+# Blue Spruce
+blue = "#336980"
+# Wild Heather
+magenta = "#93496e"
+# Cedarwood
+brown = "#79563f"
+
+# Rowan Berry
+bright_red = "#a33f42"
+# Golden Larch
+bright_yellow = "#91601b"
+# Meadow Moss
+bright_green = "#416f51"
+# Glacier Lake
+bright_cyan = "#237469"
+# Blue Spruce
+bright_blue = "#336980"
+# Wild Heather
+bright_magenta = "#93496e"
