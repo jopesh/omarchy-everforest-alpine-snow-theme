@@ -16,6 +16,10 @@ omarchy theme install https://github.com/jopesh/omarchy-everforest-alpine-snow-t
 
 You can install both variants and switch between them from the Omarchy theme menu.
 
+## Palette
+
+[Snow’s palette](colors.toml) combines 14 signature colors with five additional neutrals for raised and recessed surfaces, secondary text and emphasis. The six bright ANSI accents match their standard colors to keep terminal text readable on Snowpack.
+
 ## Wallpapers
 
 Follow the tracks through the firs, across the snowy ridge and down to a warm light by the lake.

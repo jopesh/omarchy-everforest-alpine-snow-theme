@@ -49,7 +49,7 @@
   },
   "colors": {
     "foreground": "#202e32",
-    "disabledForeground": "#596f69",
+    "disabledForeground": "#485e58",
     "focusBorder": "#10715b80",
     "widget.shadow": "#f6f5eb80",
     "selection.background": "#d1f3e480",
@@ -201,7 +201,7 @@
     "editorLineNumber.activeForeground": "#202e32",
     "editorLineNumber.dimmedForeground": "#596f6980",
     "editorCursor.background": "#f6f5eb",
-    "editorCursor.foreground": "#202e32",
+    "editorCursor.foreground": "#091c1f",
     "editor.selectionBackground": "#d1f3e4",
     "editor.selectionForeground": "#202e32",
     "editor.inactiveSelectionBackground": "#d1f3e430",
@@ -512,7 +512,7 @@
     "terminal.foreground": "#202e32",
     "terminal.border": "#596f6940",
     "terminal.selectionBackground": "#d1f3e460",
-    "terminal.selectionForeground": "#202e32",
+    "terminal.selectionForeground": "#091c1f",
     "terminal.inactiveSelectionBackground": "#d1f3e430",
     "terminal.findMatchBackground": "#88560040",
     "terminal.findMatchBorder": "#885600",
@@ -520,7 +520,7 @@
     "terminal.findMatchHighlightBorder": "#88560060",
     "terminal.hoverHighlightBackground": "#10715b20",
     "terminalCursor.background": "#f6f5eb",
-    "terminalCursor.foreground": "#202e32",
+    "terminalCursor.foreground": "#091c1f",
     "terminal.ansiBlack": "#f6f5eb",
     "terminal.ansiRed": "#a33f42",
     "terminal.ansiGreen": "#286629",
@@ -536,12 +536,12 @@
     "terminal.ansiBrightBlue": "#155c92",
     "terminal.ansiBrightMagenta": "#a02b60",
     "terminal.ansiBrightCyan": "#006b69",
-    "terminal.ansiBrightWhite": "#202e32",
+    "terminal.ansiBrightWhite": "#091c1f",
     "terminal.tab.activeBorder": "#10715b",
     "terminalCommandDecoration.defaultBackground": "#596f69",
     "terminalCommandDecoration.successBackground": "#286629",
     "terminalCommandDecoration.errorBackground": "#a33f42",
-    "terminalOverviewRuler.cursorForeground": "#202e32",
+    "terminalOverviewRuler.cursorForeground": "#091c1f",
     "terminalOverviewRuler.findMatchForeground": "#885600",
     "terminalStickyScroll.background": "#f6f5eb",
     "terminalStickyScrollHover.background": "#596f6940",
@@ -983,7 +983,7 @@
         "meta.bracket"
       ],
       "settings": {
-        "foreground": "#596f69"
+        "foreground": "#485e58"
       }
     },
     {

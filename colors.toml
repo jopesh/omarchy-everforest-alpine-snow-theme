@@ -11,19 +11,19 @@ muted = "#596f69"
 background = "#f6f5eb"
 # Drift
 dark_background = "#e8eee5"
-# Drift
-darker_background = "#e8eee5"
-# Drift
-lighter_background = "#e8eee5"
+# Recessed surface
+darker_background = "#dae5db"
+# Raised surface
+lighter_background = "#f0f3eb"
 
 # Black Spruce
 foreground = "#202e32"
-# Sagebrush
-dark_foreground = "#596f69"
-# Sagebrush
-light_foreground = "#596f69"
-# Black Spruce
-bright_foreground = "#202e32"
+# Secondary text
+dark_foreground = "#485e58"
+# Supporting text
+light_foreground = "#334946"
+# Emphasis
+bright_foreground = "#091c1f"
 
 # Rowan Berry
 red = "#a33f42"
