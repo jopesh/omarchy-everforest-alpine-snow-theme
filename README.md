@@ -2,7 +2,7 @@
 
 A light companion to [Everforest Alpine](https://github.com/jopesh/omarchy-everforest-alpine-theme) for [Omarchy](https://omarchy.org/), inspired by [sainnhe’s Everforest](https://github.com/sainnhe/everforest). Black Spruce text sits on a warm Snowpack background, with Alpine Mint for focus and pale Drift for sidebars and Chromium.
 
-![Omarchy preview of the Snow palette over Fresh Tracks](preview.png)
+![Everforest Alpine Snow in Neovim, btop, the terminal and Files](preview.png)
 
 ## Install
 

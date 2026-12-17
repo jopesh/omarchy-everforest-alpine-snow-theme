@@ -13,8 +13,8 @@ background = "#f6f5eb"
 dark_background = "#e8eee5"
 # Drift
 darker_background = "#e8eee5"
-# Snowpack
-lighter_background = "#f6f5eb"
+# Drift
+lighter_background = "#e8eee5"
 
 # Black Spruce
 foreground = "#202e32"
@@ -28,29 +28,29 @@ bright_foreground = "#202e32"
 # Rowan Berry
 red = "#a33f42"
 # Golden Larch
-yellow = "#91601b"
+yellow = "#885600"
 # Amber Ridge
-orange = "#a4502f"
+orange = "#b23e17"
 # Meadow Moss
-green = "#416f51"
+green = "#286629"
 # Glacier Lake
-cyan = "#237469"
+cyan = "#006b69"
 # Blue Spruce
-blue = "#336980"
+blue = "#155c92"
 # Wild Heather
-magenta = "#93496e"
+magenta = "#a02b60"
 # Cedarwood
 brown = "#79563f"
 
 # Rowan Berry
 bright_red = "#a33f42"
 # Golden Larch
-bright_yellow = "#91601b"
+bright_yellow = "#885600"
 # Meadow Moss
-bright_green = "#416f51"
+bright_green = "#286629"
 # Glacier Lake
-bright_cyan = "#237469"
+bright_cyan = "#006b69"
 # Blue Spruce
-bright_blue = "#336980"
+bright_blue = "#155c92"
 # Wild Heather
-bright_magenta = "#93496e"
+bright_magenta = "#a02b60"
