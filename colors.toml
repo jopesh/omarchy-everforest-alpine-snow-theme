@@ -54,3 +54,10 @@ bright_cyan = "#006b69"
 bright_blue = "#155c92"
 # Wild Heather
 bright_magenta = "#a02b60"
+
+# Omarchy app icons
+icon_main = "#0a2d2b"
+icon_main_end = "#0b3a34"
+icon_mark = "#b17000"
+icon_body = "#dae5db"
+icon_paper = "#a2cdd0"

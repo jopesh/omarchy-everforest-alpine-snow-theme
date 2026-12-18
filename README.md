@@ -20,6 +20,8 @@ You can install both variants and switch between them from the Omarchy theme men
 
 [Snow’s palette](colors.toml) combines 14 signature colors with five additional neutrals for raised and recessed surfaces, secondary text and emphasis. The six bright ANSI accents match their standard colors to keep terminal text readable on Snowpack.
 
+Papercraft icons blend Polar Night with Alpine Mint for deep spruce shapes. A brighter Golden Larch highlights small details, and Glacier Ice mixed with Blue Spruce gives the paper a cool tint. The app grid and menus use Omarchy’s defaults. Terminal and editor selections use Glacier Ice.
+
 ## Wallpapers
 
 Follow the tracks through the firs, across the snowy ridge and down to a warm light by the lake.
