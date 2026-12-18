@@ -1,8 +1,8 @@
 # Everforest Alpine Snow
 
-A lighter take on [sainnhe’s Everforest](https://github.com/sainnhe/everforest) for [Omarchy](https://omarchy.org/), with five animated winter wallpapers and a palette of snow, spruce and mint.
+A lighter take on [sainnhe’s Everforest](https://github.com/sainnhe/everforest) for [Omarchy](https://omarchy.org/), with six animated winter wallpapers and a palette of snow, spruce and mint.
 
-[Explore the palette and download all five 5K wallpapers](https://everforest-alpine.pages.dev/snow/)
+[Explore the palette and download all six 5K wallpapers](https://everforest-alpine.pages.dev/snow/)
 
 Prefer a dark desktop? Try [Everforest Alpine](https://github.com/jopesh/omarchy-everforest-alpine-theme).
 
@@ -33,8 +33,14 @@ Each scene includes a 5120 × 2880 WebP still, a 4.5-second [intro](backgrounds/
 | Sunlit Ridge | White Silence |
 | --- | --- |
 | ![Sun over a windblown ridge](backgrounds/2-Sunlit-Ridge.webp) | ![A lone spruce in a snowy meadow](backgrounds/3-White-Silence.webp) |
-| **Frozen Prism** | **Winter Haven** |
-| ![Snowy peaks reflected in the lake](backgrounds/4-Frozen-Prism.webp) | ![A cozy home beneath the snowy ridge](backgrounds/5-Winter-Haven.webp) |
+
+### First Glimpse
+
+![A distant cabin on a wooded island below the snowy overlook](backgrounds/4-First-Glimpse.webp)
+
+| Frozen Prism | Winter Haven |
+| --- | --- |
+| ![Snowy peaks reflected in the lake](backgrounds/5-Frozen-Prism.webp) | ![A cozy home beneath the snowy ridge](backgrounds/6-Winter-Haven.webp) |
 
 ## License
 
