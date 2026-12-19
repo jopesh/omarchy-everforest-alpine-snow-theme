@@ -1,0 +1,122 @@
+/**
+ * @name Everforest Alpine Snow
+ * @author jopesh
+ * @version 1.0.0
+ * @description Snowpack, spruce and mint for Discord's Light appearance.
+ * @source https://github.com/jopesh/omarchy-everforest-alpine-snow-theme
+ */
+
+.theme-light:not(.custom-user-profile-theme) {
+  /* Server rail, channel list, chat and raised surfaces */
+  --app-frame-background: #dae5db;
+  --background-base-lowest: #dae5db;
+  --background-base-lower: #e8eee5;
+  --background-base-low: #f6f5eb;
+  --background-surface-high: #f0f3eb;
+  --background-surface-higher: #f6f5eb;
+  --background-surface-highest: #f6f5eb;
+  --background-primary: #f6f5eb;
+  --background-secondary: #e8eee5;
+  --background-secondary-alt: #dae5db;
+  --background-tertiary: #dae5db;
+  --background-floating: #f6f5eb;
+  --chat-background-default: #f6f5eb;
+  --chat-background: #f6f5eb;
+  --home-background: #f6f5eb;
+  --modal-background: #f6f5eb;
+  --modal-footer-background: #e8eee5;
+  --card-background-default: #f0f3eb;
+  --background-code: #e8eee5;
+  --embed-background: #e8eee5;
+
+  /* Text and navigation */
+  --text-default: #202e32;
+  --text-normal: #202e32;
+  --text-strong: #091c1f;
+  --text-subtle: #334946;
+  --text-muted: #485e58;
+  --text-link: #155c92;
+  --text-brand: #10715b;
+  --text-feedback-positive: #286629;
+  --text-feedback-warning: #885600;
+  --text-feedback-critical: #a33f42;
+  --header-primary: #091c1f;
+  --header-secondary: #485e58;
+  --channels-default: #334946;
+  --channel-icon: #485e58;
+  --icon-default: #334946;
+  --icon-subtle: #485e58;
+  --icon-muted: #596f69;
+  --icon-strong: #091c1f;
+  --icon-link: #155c92;
+  --interactive-text-default: #334946;
+  --interactive-text-hover: #202e32;
+  --interactive-text-active: #091c1f;
+  --interactive-icon-default: #485e58;
+  --interactive-icon-hover: #202e32;
+  --interactive-icon-active: #10715b;
+  --interactive-background-hover: #202e320d;
+  --interactive-background-active: #10715b24;
+  --interactive-background-selected: #d1f3e4;
+
+  /* Messages, mentions and reactions */
+  --message-background-hover: #10715b0a;
+  --message-highlight-background-default: #d1f3e4;
+  --message-highlight-background-hover: #10715b20;
+  --message-mentioned-background-default: #88560012;
+  --message-mentioned-background-hover: #88560020;
+  --mention-background: #d1f3e4;
+  --mention-foreground: #10715b;
+  --reaction-background-default: #e8eee5;
+  --reaction-text-default: #202e32;
+  --reaction-background-reacted-default: #d1f3e4;
+  --reaction-border-reacted-default: #10715b;
+  --reaction-text-reacted-default: #10715b;
+
+  /* Composer, borders and focus */
+  --channeltextarea-background: #e8eee5;
+  --channel-text-area-placeholder: #485e58;
+  --input-background-default: #f0f3eb;
+  --input-text-default: #202e32;
+  --input-placeholder-text-default: #485e58;
+  --input-border-default: #202e3240;
+  --input-border-hover: #596f69;
+  --input-border-active: #10715b;
+  --border-muted: #202e3214;
+  --border-subtle: #202e3220;
+  --border-normal: #202e3230;
+  --border-strong: #202e3260;
+  --border-focus: #155c92;
+  --focus-primary: #155c92;
+
+  /* Discord and Vencord controls */
+  --background-brand: #10715b;
+  --brand-500: #10715b;
+  --control-primary-background-default: #10715b;
+  --control-primary-background-hover: #334946;
+  --control-primary-background-active: #202e32;
+  --control-primary-border-default: #10715b;
+  --control-primary-border-hover: #334946;
+  --control-primary-border-active: #202e32;
+  --control-primary-text-default: #f6f5eb;
+  --control-primary-text-hover: #f6f5eb;
+  --control-primary-text-active: #f6f5eb;
+  --control-primary-icon-default: #f6f5eb;
+  --control-primary-icon-hover: #f6f5eb;
+  --control-primary-icon-active: #f6f5eb;
+  --control-secondary-background-default: #e8eee5;
+  --control-secondary-background-hover: #dae5db;
+  --control-secondary-background-active: #d1f3e4;
+  --control-secondary-text-default: #202e32;
+  --control-secondary-text-hover: #202e32;
+  --control-secondary-text-active: #091c1f;
+  --checkbox-background-selected-default: #10715b;
+  --checkbox-border-selected-default: #10715b;
+  --switch-background-selected-default: #10715b;
+  --radio-background-selected-default: #10715b;
+}
+
+.theme-light ::selection {
+  background-color: #d1f3e4;
+  color: #202e32;
+}

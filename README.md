@@ -16,6 +16,12 @@ omarchy theme install https://github.com/jopesh/omarchy-everforest-alpine-snow-t
 
 You can install both variants and switch between them from the Omarchy theme menu.
 
+### Vencord
+
+1. In Discord, select **Light** under **User Settings → Appearance**.
+2. Go to **Vencord → Themes → Local Themes** and choose **Open Themes Folder**.
+3. Copy [vencord.theme.css](vencord.theme.css) into that folder and enable **Everforest Alpine Snow** in Vencord.
+
 ## Palette
 
 [Snow’s palette](colors.toml) combines 14 signature colors with five additional neutrals for raised and recessed surfaces, secondary text and emphasis. The six bright ANSI accents match their standard colors to keep terminal text readable on Snowpack.
