@@ -6,7 +6,7 @@ A lighter take on [sainnhe’s Everforest](https://github.com/sainnhe/everforest
 
 Prefer a dark desktop? Try [Everforest Alpine](https://github.com/jopesh/omarchy-everforest-alpine-theme).
 
-![Everforest Alpine Snow in Neovim, btop, the terminal and Files](preview.png)
+![Neovim showing the Everforest Alpine Snow palette on the left and the Frozen Prism wallpaper on the right](preview.png)
 
 ## Install
 
